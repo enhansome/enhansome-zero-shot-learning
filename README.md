@@ -1,6 +1,6 @@
 # Awesome Zero-Shot Learning with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,508 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,042 | 🐛 103 | 📅 2026-09-02
 
 A curated list of resources including papers, comparitive results on standard datasets and relevant links pertaining to zero-shot learning.
 
@@ -200,7 +200,7 @@ Contributions are welcome. Please see the [issue](https://github.com/chichilicio
 
 ### Datasets
 
-* **LAD:** Large-scale Attribute Dataset. Categories:230. [\[link\]](https://github.com/PatrickZH/A-Large-scale-Attribute-Dataset-for-Zero-shot-Learning) ⭐ 41 | 🐛 0 | 📅 2019-10-19
+* **LAD:** Large-scale Attribute Dataset. Categories:230. [\[link\]](https://github.com/PatrickZH/A-Large-scale-Attribute-Dataset-for-Zero-shot-Learning) ⭐ 42 | 🐛 0 | 📅 2019-10-19
 * **CUB:** Caltech-UCSD Birds. Categories:200. [\[link\]](http://www.vision.caltech.edu/visipedia/CUB-200-2011.html)
 * **AWA2:** Animals with Attributes. Categories:50. [\[link\]](https://cvml.ist.ac.at/AwA2/)
 * **aPY:** attributes Pascal and Yahoo. Categories:32 [\[link\]](http://vision.cs.uiuc.edu/attributes/)
@@ -227,4 +227,4 @@ This can be used as an introductory code to obtain the basic understanding of Ze
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

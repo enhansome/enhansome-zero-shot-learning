@@ -882,7 +882,7 @@
                 "open_issues": 0,
                 "owner": "PatrickZH",
                 "repo": "A-Large-scale-Attribute-Dataset-for-Zero-shot-Learning",
-                "stars": 41,
+                "stars": 42,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:42.739Z"
@@ -897,7 +897,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:48:37.189Z",
+    "last_updated": "2026-11-30T04:18:56.650Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers, code and resources pertaining to zero shot learning",
