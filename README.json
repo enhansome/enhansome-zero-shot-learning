@@ -67,7 +67,7 @@
                     "open_issues": 12,
                     "owner": "osierboy",
                     "repo": "GEM-ZSL",
-                    "stars": 60,
+                    "stars": 59,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T06:57:42.739Z"
@@ -897,7 +897,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T18:17:43.578Z",
+    "last_updated": "2027-01-02T03:33:12.409Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of papers, code and resources pertaining to zero shot learning",
